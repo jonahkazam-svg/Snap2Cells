@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="snapTab" label="Snap2Cells">
+        <group id="snapGrp" label="Screenshot to Cells">
+          <button id="snapExtract" label="Picture to Table" size="large"
+                  imageMso="TableInsertGallery" onAction="OnExtract"
+                  screentip="Turn the selected screenshot into a live table"
+                  supertip="Select a pasted picture of a financial table, then click to extract its numbers into editable cells right where the picture sits."/>
+          <button id="snapKey" label="API Key" size="large"
+                  imageMso="ProtectDocument" onAction="OnSetKey"
+                  screentip="Set your OpenAI API key"
+                  supertip="Paste your OpenAI API key. Stored only on this PC."/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

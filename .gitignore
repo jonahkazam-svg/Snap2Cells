@@ -1,0 +1,17 @@
+# generated at build time
+addin/mBrain.bas
+
+# dev / debug / runtime artifacts
+test/
+*.log
+build-log.txt
+fix-brain-log.txt
+fix-brain-done.txt
+_run_build.bat
+fix-brain.bat
+snap_blank.xlsx
+
+# secrets / local
+key.txt
+*.env
+.env
